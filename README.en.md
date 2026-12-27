@@ -12,6 +12,8 @@
 [![Backend](https://img.shields.io/badge/Backend-FastAPI%20%2B%20pywebview-009688)](#architecture)
 [![License](https://img.shields.io/badge/License-AGPL--3.0-orange)](LICENSE)
 
+[Download the latest release](https://github.com/Shadner-Xdn/LiveCap/releases/latest) · [Report a bug or suggest a feature](https://github.com/Shadner-Xdn/LiveCap/issues/new/choose) · [Report a security issue](https://github.com/Shadner-Xdn/LiveCap/blob/main/SECURITY.md)
+
 </div>
 
 ---
@@ -55,18 +57,37 @@ Powered by a table-driven integration of **[ihmily/DouyinLiveRecorder](https://g
 
 ---
 
+## Quick start
+
+1. In **Rooms (直播间)**, click **+ Add**, paste the stream URL and enable **Start monitoring after adding**. LiveCap starts recording when the stream goes live.
+2. Select the room and set **Danmaku mode** to **Follow recording (跟随录制)**. In **Settings**, enable **Automatically generate danmaku SRT (自动生成弹幕 SRT)**. Check the live chat panel for incoming messages.
+3. After recording stops and the files are archived, open **Files**, select the recording and open its folder. If chat was captured, load the matching `*.弹幕.srt` file in your video player. For example, `Sunset.ts` pairs with `Sunset.弹幕.srt`.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Shadner-Xdn/LiveCap/main/assets/screenshots/rooms.png" alt="LiveCap room settings and incoming chat" width="49%">
+<img src="https://raw.githubusercontent.com/Shadner-Xdn/LiveCap/main/assets/screenshots/replay.png" alt="Playback with a synchronized chat subtitle" width="49%">
+</p>
+
+*The screenshots use a sample room and simulated chat. The replay uses a synthetic clip and a browser player.*
+
+---
+
 ## Download & Installation
 
 New rooms start in standby. Select the monitoring option when adding a room, or use **Start All** on the Launchpad to start eligible rooms. Advanced settings hide stored credentials. Leave a field blank to keep its value or select the corresponding checkbox to clear it.
 
-Get the latest Windows x64 build from **[Releases](https://github.com/wentao-sun/LiveCap/releases/tag/v0.1.0)**:
+Get the latest Windows 10 or 11 x64 build from **[Releases](https://github.com/Shadner-Xdn/LiveCap/releases/latest)**:
 
 | Package | Filename | Best For |
 | --- | --- | --- |
-| **Windows Installer (Recommended)** | [`LiveCap-Danmaku-Setup-v0.1.0.exe`](https://github.com/wentao-sun/LiveCap/releases/download/v0.1.0/LiveCap-Danmaku-Setup-v0.1.0.exe) | Guided installation with Desktop & Start Menu shortcuts, preserves existing `config/` on upgrade, standard Windows uninstaller, no admin privileges required |
-| **Portable ZIP** | [`LiveCap-Danmaku-Portable-v0.1.0.zip`](https://github.com/wentao-sun/LiveCap/releases/download/v0.1.0/LiveCap-Danmaku-Portable-v0.1.0.zip) | Extract to a new writable folder and run `DouyinLiveRecorderWeb.exe` directly |
+| **Windows Installer (Recommended)** | [`LiveCap-Danmaku-Setup-v0.1.0.exe`](https://github.com/Shadner-Xdn/LiveCap/releases/download/v0.1.0/LiveCap-Danmaku-Setup-v0.1.0.exe) | Guided installation with Desktop & Start Menu shortcuts, preserves existing `config/` on upgrade, standard Windows uninstaller, no admin privileges required |
+| **Portable ZIP** | [`LiveCap-Danmaku-Portable-v0.1.0.zip`](https://github.com/Shadner-Xdn/LiveCap/releases/download/v0.1.0/LiveCap-Danmaku-Portable-v0.1.0.zip) | Extract to a new writable folder and run `DouyinLiveRecorderWeb.exe` directly |
 
-> Matching `.sha256` checksum files are published alongside each binary for integrity verification.
+> Before installing or extracting, run this PowerShell command in your downloads folder and compare the hash with the matching `.sha256` file on the release page.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\LiveCap-Danmaku-Setup-v0.1.0.exe
+```
 
 ---
 

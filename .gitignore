@@ -3,6 +3,10 @@
 !/.gitignore
 !/README.md
 !/README.en.md
+!/SECURITY.md
+!/assets/
+!/assets/screenshots/
+!/assets/screenshots/*.png
 !/LICENSE
 !/THIRD_PARTY_NOTICES.md
 !/使用说明.txt

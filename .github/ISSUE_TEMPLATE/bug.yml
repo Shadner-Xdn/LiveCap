@@ -1,0 +1,46 @@
+name: 故障报告 / Bug report
+description: 录制、弹幕、字幕或桌面程序异常 / Recording, chat, subtitle or desktop issues
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        此表单公开可见。请移除 Cookie、令牌、密钥、直播间地址、个人信息和本机路径。请勿直接上传整个诊断包。
+        This form is public. Remove cookies, tokens, keys, stream URLs, personal details and local paths. Do not attach full diagnostic archives.
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本与安装方式 / App version and package
+      placeholder: v0.1.0, Portable ZIP
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows 版本 / Windows version
+      placeholder: Windows 11 24H2 x64
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: 直播平台 / Streaming platform
+      placeholder: Bilibili, Twitch, N/A
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      description: 请列出操作顺序、录制格式和相关设置。Include the sequence, recording format and relevant settings.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 预期与实际结果 / Expected and actual results
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 脱敏日志或截图 / Redacted logs or screenshots
+      description: 只贴相关片段，检查截图和日志中是否有敏感信息。Share only relevant excerpts and check for sensitive details.

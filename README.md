@@ -12,6 +12,8 @@
 [![Backend](https://img.shields.io/badge/Backend-FastAPI%20%2B%20pywebview-009688)](#技术架构)
 [![License](https://img.shields.io/badge/License-AGPL--3.0-orange)](LICENSE)
 
+[下载最新版](https://github.com/Shadner-Xdn/LiveCap/releases/latest) · [反馈故障或建议](https://github.com/Shadner-Xdn/LiveCap/issues/new/choose) · [私密报告安全问题](https://github.com/Shadner-Xdn/LiveCap/blob/main/SECURITY.md)
+
 </div>
 
 ---
@@ -55,18 +57,37 @@
 
 ---
 
+## 三步录制与回放
+
+1. 在「直播间」点击「+ 添加」，粘贴直播间地址，勾选「添加后立即开始监测录制」。开播后会自动录制。
+2. 选中房间，在「弹幕控制与实时流」中选择「跟随录制」，并在「软件设置」中开启「自动生成弹幕 SRT」。有新弹幕时，可在实时列表中查看。
+3. 停录并完成归档后，在「文件管理」选中录像并打开所在目录。有同期弹幕时，在播放器中加载对应的 `*.弹幕.srt`。例如 `山野日落.ts` 对应 `山野日落.弹幕.srt`。
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Shadner-Xdn/LiveCap/main/assets/screenshots/rooms.png" alt="直播间的弹幕采集设置和实时消息" width="49%">
+<img src="https://raw.githubusercontent.com/Shadner-Xdn/LiveCap/main/assets/screenshots/replay.png" alt="回放时显示同步弹幕字幕" width="49%">
+</p>
+
+*截图使用示例房间和模拟弹幕。回放画面由合成视频和浏览器播放器演示。*
+
+---
+
 ## 下载与安装
 
 新建房间默认待命。勾选「添加后立即开始监测录制」可立即监测，或在启动台点击「全部开始」启动可操作的待命房间。高级配置隐藏已保存的凭据，留空保留原值，清除时请显式勾选对应选项。
 
-前往 **[Releases](https://github.com/wentao-sun/LiveCap/releases/tag/v0.1.0)** 页面下载最新版（Windows 10 / 11 x64）：
+前往 **[Releases](https://github.com/Shadner-Xdn/LiveCap/releases/latest)** 页面下载最新版（Windows 10 / 11 x64）：
 
 | 分发形态 | 文件名 | 适用人群 |
 | --- | --- | --- |
-| **标准安装包（推荐）** | [`LiveCap-Danmaku-Setup-v0.1.0.exe`](https://github.com/wentao-sun/LiveCap/releases/download/v0.1.0/LiveCap-Danmaku-Setup-v0.1.0.exe) | 常规桌面使用：带图形安装向导、桌面与开始菜单「影幕录播」快捷方式、覆盖升级保留已有配置与标准卸载，无需管理员权限 |
-| **绿色免安装版** | [`LiveCap-Danmaku-Portable-v0.1.0.zip`](https://github.com/wentao-sun/LiveCap/releases/download/v0.1.0/LiveCap-Danmaku-Portable-v0.1.0.zip) | 便携使用：完整解压到新的可写目录，直接运行 `DouyinLiveRecorderWeb.exe` |
+| **标准安装包（推荐）** | [`LiveCap-Danmaku-Setup-v0.1.0.exe`](https://github.com/Shadner-Xdn/LiveCap/releases/download/v0.1.0/LiveCap-Danmaku-Setup-v0.1.0.exe) | 常规桌面使用：带图形安装向导、桌面与开始菜单「影幕录播」快捷方式、覆盖升级保留已有配置与标准卸载，无需管理员权限 |
+| **绿色免安装版** | [`LiveCap-Danmaku-Portable-v0.1.0.zip`](https://github.com/Shadner-Xdn/LiveCap/releases/download/v0.1.0/LiveCap-Danmaku-Portable-v0.1.0.zip) | 便携使用：完整解压到新的可写目录，直接运行 `DouyinLiveRecorderWeb.exe` |
 
-> 发布页随附同名 `.sha256` 校验文件，安装或解压前可核验文件完整性。
+> 安装或解压前，在下载目录运行以下 PowerShell 命令，将输出的哈希值与发布页对应的 `.sha256` 文件核对。
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\LiveCap-Danmaku-Setup-v0.1.0.exe
+```
 
 ---
 
